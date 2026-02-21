@@ -1,0 +1,7 @@
+{
+  "name": "local/teste01",
+  "type": "project",
+  "require": {
+    "php": ">=8.1"
+  }
+}
